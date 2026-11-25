@@ -5,7 +5,9 @@
   <br>
   <img src="static/images/logo-name.svg" alt="StackPilot" width="340">
 </p>
+> Note (AI-Assisted R&D Tool):
 
+Инструмент создан для автоматизации рутинного разворачивания окружений и создания проектов. Моя зона ответственности — архитектура; UI-слой (Tauri / Svelte), большая часть бэкенда и бойлерплейт собраны с использованием LLM-агентов.
 > От идеи до готового каркаса проекта за 5–10 минут. Вместо нескольких часов настройки окружения.
 
 [![License: AGPL-3.0-only](https://img.shields.io/badge/license-AGPL--3.0--only-blue.svg)](https://www.gnu.org/licenses/agpl-3.0.html)
